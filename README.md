@@ -2,17 +2,8 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/06f3c8a2-0581-4b99-a39f-9460d93d0ec3
+**URL**: https://github.com/afroz677/facility-finder-java.git
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/06f3c8a2-0581-4b99-a39f-9460d93d0ec3) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
 
 **Use your preferred IDE**
 
@@ -59,12 +50,8 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
+- MySQL java
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/06f3c8a2-0581-4b99-a39f-9460d93d0ec3) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
 
 Yes, you can!
 
