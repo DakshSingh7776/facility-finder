@@ -1,6 +1,6 @@
 ## Project info
 
-**URL**: https://github.com/afroz677/facility-finder-java.git
+**URL**: https://facility-finder-java.lovable.app/
 
 
 **Use your preferred IDE**
